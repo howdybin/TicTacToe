@@ -1,0 +1,47 @@
+{
+  "cli_version": "0.6.1",
+  "checkpoint_id": "4366fc711b99",
+  "session_id": "9575ed5c-5bb8-4e54-a018-ef49904d09c7",
+  "strategy": "manual-commit",
+  "created_at": "2026-05-17T19:18:42.56151Z",
+  "branch": "test/review-app-hooks",
+  "checkpoints_count": 0,
+  "files_touched": [
+    "README.md"
+  ],
+  "agent": "Claude Code",
+  "model": "claude-opus-4-7",
+  "turn_id": "d60c05c64c08",
+  "token_usage": {
+    "input_tokens": 12,
+    "cache_creation_tokens": 9660,
+    "cache_read_tokens": 95561,
+    "output_tokens": 1348,
+    "api_call_count": 6
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-05-17T19:18:42.558788Z",
+    "agent_lines": 2,
+    "agent_removed": 2,
+    "human_added": 0,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 2,
+    "total_lines_changed": 4,
+    "agent_percentage": 100,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 109,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".claude/agents/entire-search.md": 25,
+        ".claude/settings.json": 84
+      }
+    }
+  ]
+}

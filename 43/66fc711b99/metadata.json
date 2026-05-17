@@ -1,0 +1,25 @@
+{
+  "cli_version": "0.6.1",
+  "checkpoint_id": "4366fc711b99",
+  "strategy": "manual-commit",
+  "branch": "test/review-app-hooks",
+  "checkpoints_count": 0,
+  "files_touched": [
+    "README.md"
+  ],
+  "sessions": [
+    {
+      "metadata": "/43/66fc711b99/0/metadata.json",
+      "transcript": "/43/66fc711b99/0/full.jsonl",
+      "content_hash": "/43/66fc711b99/0/content_hash.txt",
+      "prompt": "/43/66fc711b99/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 12,
+    "cache_creation_tokens": 9660,
+    "cache_read_tokens": 95561,
+    "output_tokens": 1348,
+    "api_call_count": 6
+  }
+}
