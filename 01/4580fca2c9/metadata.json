@@ -1,0 +1,35 @@
+{
+  "cli_version": "0.6.1",
+  "checkpoint_id": "014580fca2c9",
+  "strategy": "manual-commit",
+  "branch": "test/review-app-hooks",
+  "checkpoints_count": 0,
+  "files_touched": [
+    ".editorconfig",
+    ".github/workflows/build.yml",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "README.md",
+    "TicTacToe/Core.cpp",
+    "TicTacToe/Main.cpp",
+    "TicTacToe/Statistics.cpp",
+    "TicTacToe/Statistics.h",
+    "TicTacToe/TicTacToe.vcxproj",
+    "TicTacToe/TicTacToe.vcxproj.filters"
+  ],
+  "sessions": [
+    {
+      "metadata": "/01/4580fca2c9/0/metadata.json",
+      "transcript": "/01/4580fca2c9/0/full.jsonl",
+      "content_hash": "/01/4580fca2c9/0/content_hash.txt",
+      "prompt": "/01/4580fca2c9/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 48,
+    "cache_creation_tokens": 70052,
+    "cache_read_tokens": 812369,
+    "output_tokens": 9700,
+    "api_call_count": 24
+  }
+}
