@@ -12,6 +12,8 @@ You can choose from three difficulties:
 
 Also you can change your sign and choose whose is the first turn. And you can get a hint (the best available move) if you need.
 
+The game keeps __persistent statistics__ of your wins, losses and draws in `stats.txt`, so your overall record and win rate carry over between sessions.
+
 <p align="center"> 
 <img src="https://github.com/VengerAndrey/TicTacToe/blob/master/game.png">
 </p>
