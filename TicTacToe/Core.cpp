@@ -9,6 +9,7 @@
 #include "MouseTrack.h"
 #include "MyMenu.h"
 #include "Menus.h"
+#include "Statistics.h"
 #include "Core.h"
 
 using namespace std;
@@ -371,6 +372,8 @@ void gameover(int state) {
 	}
 
 	is_match = false;
+
+	record_result(static_cast<States>(state));
 
 	MessageBoxA(0, s.c_str(), "GAMEOVER", MB_OK);
 	game();
